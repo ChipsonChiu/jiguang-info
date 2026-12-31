@@ -1,0 +1,179 @@
+:root{--ink:#163539;--mid:#436368;--sea:#126462;--line:#cbd9d2;--bg:#faf9f2;--foam:#e7f0e9;--sun:#9a482b;--song:'Songti TC','Songti SC','Noto Serif CJK TC',serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.9 -apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans CJK TC',sans-serif;overflow-wrap:anywhere}
+a{color:var(--sea);text-underline-offset:.28em;text-decoration-thickness:1px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:4px}
+a:hover{color:var(--sun)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,dl,figure,ol,blockquote{margin:0}
+h1,h2,h3{font-family:var(--song);line-height:1.45;letter-spacing:.02em;text-wrap:balance}
+h1{font-size:clamp(30px,4.2vw,52px);margin:17px 0 22px}
+h2{font-size:clamp(23px,2.8vw,32px);margin-bottom:18px}
+h3{font-size:22px}
+.mast,.wrap,footer{max-width:1172px;width:calc(100% - 96px);margin:auto}
+.mast,.logo,nav,footer{display:flex;align-items:center;flex-wrap:wrap}
+.mast,footer{justify-content:space-between;gap:10px 24px}
+.mast{padding:19px 0;border-bottom:1px solid var(--line)}
+.logo,nav a,.button{text-decoration:none}
+.logo{gap:10px;color:var(--ink);white-space:nowrap}
+.logo b{font:700 26px var(--song);letter-spacing:.09em}
+.logo small,.kicker{font:600 12px/1.6 -apple-system,sans-serif;letter-spacing:.14em;color:var(--mid)}
+.logo img{border-radius:9px}
+nav{gap:4px 26px;font-size:15px}
+nav a{padding:6px 0;font-weight:550}
+nav a[aria-current],nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:28px;padding:clamp(36px,5.5vw,82px) 0}
+.lead{color:var(--mid);max-width:34em;line-height:1.95;font-size:18px}
+.kicker{color:var(--sun);font-size:13px;letter-spacing:.12em}
+.button{display:inline-block;background:var(--sea);border-radius:30px;color:white;padding:9px 22px;font-size:16px}
+.button:hover{color:white;background:var(--sun)}
+.actions{display:flex;flex-wrap:wrap;gap:12px 25px;align-items:center;margin-top:28px;font-size:16px}
+figcaption{margin-top:12px;text-align:center;font-size:14px;color:var(--mid)}
+section{padding:46px 0;border-top:1px solid var(--line);scroll-margin-top:12px}
+section:target h2{color:var(--sun)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:4%}
+.duo article{padding:0 0 16px}
+.duo p,section p+p,section p+ol,section p+dl,section dl+p,ol+p{margin-top:12px}
+.splash{border-radius:14px;width:100%;margin:0 auto 12px}
+.guides{display:grid;grid-template-columns:repeat(2,1fr);gap:0 5%;margin-top:26px}
+.guides a{display:block;padding:22px 0;border-top:1px solid var(--line);text-decoration:none}
+.guides a span{display:block;color:var(--mid);font-size:16px;margin-top:7px}
+.guides a b{font:600 22px/1.6 var(--song)}
+.guides a:hover b{text-decoration:underline}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:34px;background:var(--foam);padding:28px 32px;border-radius:16px;margin:0 0 16px}
+.compare p{margin-top:10px}
+.label{font-size:14px;color:var(--mid)}
+footer{padding:23px 0 46px;border-top:1px solid var(--line);font-size:14px;color:var(--mid)}
+.read{max-width:775px;margin:auto}
+.read header{padding:55px 0 36px}
+.read .lead{max-width:none}
+.read h1{font-size:clamp(30px,3.8vw,42px)}
+.read section{padding:34px 0}
+.read h2{font-size:clamp(23px,2.5vw,28px)}
+.read h2 a{color:inherit;text-decoration:none}
+.read h2 a:hover{text-decoration:underline}
+dt{color:var(--sea);font-weight:650;margin-top:17px}
+dd{margin:3px 0}
+dl,blockquote{border-left:3px solid #9bbdb2;padding-left:22px}
+ol{padding-left:1.5em}
+li+li{margin-top:.5em}
+blockquote{font-family:var(--song);font-size:20px;padding:6px 20px;margin:18px 0}
+.related a{font-size:16px;text-decoration:underline}
+.related{margin-bottom:14px}
+@media(max-width:880px){.mast,.wrap,footer{width:calc(100% - 48px)}.mast nav{gap:0 16px}.hero{grid-template-columns:1fr 44%;gap:12px}.lead{font-size:17px}.hero h1{font-size:3.9vw}}
+@media(max-width:700px){.hero,.duo,.guides,.compare{grid-template-columns:1fr;gap:14px}.hero h1{font-size:clamp(27px,7.75vw,40px)}.hero figure{max-width:440px;margin:auto}.mast{gap:4px;padding:13px 0}.mast nav{width:100%;gap:0 16px;font-size:14px}.wrap,.mast,footer{width:calc(100% - 40px)}section{padding:30px 0}.read header{padding:32px 0}.compare{padding:22px}.guides a{padding:14px 0}.splash{min-height:132px;object-fit:cover}.actions{margin-top:20px}.hero{padding:30px 0;gap:22px}footer nav{gap:0 17px}.read section{padding:26px 0}}
+@media print{nav,.actions,footer{display:none}section{padding:18px 0}body{font-size:11pt}h1,h2,h3,dt{break-after:avoid}figure,.compare{break-inside:avoid}}
+
+.hero h1 span{display:block}.intent{max-width:31em;margin-top:14px;color:var(--mid)}.logo small{font-size:15px}
+.introB{display:grid;grid-template-columns:1fr 1fr;gap:3%}.introB h2,#guides h2{margin-top:10px}.compare{margin-top:20px}
+@media(max-width:800px){.introB{display:block}.hero .lead{font-size:16px}}
+@media(max-width:360px){.hero h1{font-size:25px}.mast nav{gap:0 12px}}
+
+.hero h1{font-size:clamp(30px,4.1vw,52px);line-height:1.4;letter-spacing:.005em;margin:14px 0}
+.hero h1 span:first-child{font-size:1.03em}
+.hero h1 span:last-child{font-size:.89em}
+.pair>div{display:flex;gap:5%;justify-content:center;align-items:flex-start}
+.pair a{width:41%;max-width:215px}.pair a:last-child{margin-top:8%}
+.pair img{border-radius:12% / 5.5%;box-shadow:0 10px 30px #1b363828}
+.pair figcaption{margin-top:22px}.introB{align-items:center}
+@media(min-width:701px){.hero{padding:46px 0 35px}}
+.hero h1 .divide{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.motto{font:600 23px/1.6 var(--song);letter-spacing:.085em;color:var(--sun);margin:0 0 14px}
+.story{display:grid;grid-template-columns:1fr 1fr;border-radius:20px;background:linear-gradient(115deg,#f5ead9,#f9efda 30%,#e3efe7 85%);padding:34px 4%;border:none;gap:28px;margin:0 0 48px}
+.story h2{font-size:clamp(23px,2.4vw,32px);margin:12px 0}.story .linkline{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:9px 20px;padding-top:16px;border-top:1px solid #b2c6bd;font-size:16px}
+table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left;font-size:16px;line-height:1.7}th,td{border-bottom:1px solid var(--line);padding:13px;vertical-align:top}th{color:var(--sea)}thead th{background:var(--foam)}thead th:first-child{width:19%}
+caption{text-align:left;font-weight:600;padding:19px 0 10px}.comparison{margin-bottom:12px}
+@media(max-width:900px){.hero h1{font-size:3.96vw}.mast nav{gap:0 14px}}
+@media(max-width:700px){.hero h1{font-size:clamp(25px,8vw,38px)}.motto{font-size:20px}.story{grid-template-columns:1fr;padding:22px;gap:23px;margin:0 0 25px}.story h2{margin:7px 0}.story h2 br{display:none}table{font-size:14px}th,td{padding:11px 6px}.introB h2{font-size:clamp(21px,5.6vw,26px)}}
+
+@media(max-width:370px){.mast nav{font-size:13px;gap:0 6px;justify-content:space-between}.pair figcaption{font-size:13px;text-wrap:balance}.hero .actions{gap:9px 13px;font-size:14px}.hero .button{font-size:14px;padding:9px 13px}}
+
+/* A · 節氣手札 */
+p,h1,h2,h3,figcaption,li{text-wrap:pretty}
+.hero h1 span:last-child{font-size:.86em}
+.hero h1 span:first-child{font-size:1.03em}
+.hero .motto{font-size:22px}
+.hero .lead{font-size:clamp(16px,1.45vw,19px)}
+.hero .pair a{max-width:213px}
+.mast nav{gap:6px 23px}
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:16px 42px;align-items:center}
+.showcase>p{color:var(--mid);font-size:17px}
+.showcase h2{margin:8px 0 0}
+.season-cards{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:2.1%;margin:8px 0 2px}
+.season-cards a{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:8px;text-decoration:none;color:var(--ink);padding-bottom:14px;border-bottom:1px solid var(--line)}
+.season-cards img{grid-column:1/-1;width:100%;border-radius:16px;margin-bottom:12px}
+.season-cards strong{font:700 27px/1.6 var(--song)}
+.season-cards a:hover strong{text-decoration:underline;text-underline-offset:6px}
+.season-cards a span{font-size:15px;color:var(--sun)}
+.season-cards small{grid-column:1/-1;color:var(--mid);font-size:15px}
+.stripline{display:flex;justify-content:space-between;gap:10px 20px;align-items:baseline;flex-wrap:wrap;grid-column:1/-1}
+.introB{gap:7%}
+.introB h2{margin-bottom:12px}.introB p{max-width:32em}
+.story{gap:22px 42px}.story>header{grid-column:1/-1;border-bottom:1px solid #b2c6bd}
+.story h3{font-size:clamp(22px,2.25vw,30px);margin:11px 0}
+.story h2{margin:6px 0 16px}
+.story .linkline{margin-top:3px}
+#questions>p{max-width:47em}
+#questions>.guides+p{font-size:16px;color:var(--mid)}
+.tablepan{overflow:auto;margin-bottom:15px}.tablepan:focus-visible{outline:2px solid var(--sun)}
+.seasonbook{max-width:950px;margin:0 auto}
+.bookhead{padding:50px 0 24px}
+.bookhead h1{font-size:clamp(27px,3.75vw,43px)}
+.bookhead .lead{max-width:41em}
+#season-links{gap:14px;margin-top:24px}
+#season-links a{border:1px solid var(--teal,#6b9c8e);border-radius:40px;min-width:80px;padding:6px 20px;text-align:center}
+#season-links a:hover{background:var(--sea);color:white}
+.interpret{padding:22px 28px;background:var(--foam);border-radius:14px;font-size:16px;margin-bottom:34px}
+.interpret p+p{margin-top:12px}
+.chapter header{display:flex;align-items:center;gap:24px}
+.chapter img{width:min(134px,22vw);height:auto;border-radius:7px}
+.chapter h2{margin:8px 0 0}
+.chapter thead th:first-child{width:11%}
+.chapter thead th:last-child{width:19%}
+.chapter table{min-width:740px}
+.chapter td,.chapter th{padding:12px 10px;font-size:16px}
+.chapter th a{white-space:nowrap}
+.chapter tr{scroll-margin-top:85px}
+.chapter tr:target,.chapter tr:hover{background:#ffebd2}
+.chapter details{margin-top:12px;padding:12px 20px;border-radius:12px;background:#f5efe1}
+.chapter summary{cursor:pointer;color:var(--sun);font-weight:600}
+.snippets{margin:12px 0 0;list-style:none;padding:0}
+.snippets li{display:flex;gap:15px}.snippets a{white-space:nowrap}
+.tohead{display:inline-block;font-size:14px;margin-top:14px}
+@media(max-width:990px){
+.mast nav{gap:4px 14px}
+.hero .actions{gap:8px 14px}.hero .button{padding:8px 17px}
+.season-cards strong{font-size:23px}.season-cards a span,.season-cards small{font-size:14px}
+}
+@media(max-width:800px){.introB p{max-width:none}.introB figure{margin:24px auto 0;max-width:440px}.showcase{grid-template-columns:1fr}.mast nav{font-size:14px}.hero .motto{font-size:20px}}
+@media(max-width:700px){
+.mast nav{gap:3px 12px;font-size:14px}
+.hero{gap:26px}.hero .pair{width:min(100%,420px);margin:auto}.hero .pair a{width:43%}.hero .lead{font-size:16px}.hero h1 span:last-child{font-size:.9em}
+.hero .actions{gap:10px 18px;margin-top:22px;font-size:15px}.hero .button{font-size:15px}
+.season-cards{grid-template-columns:1fr 1fr;gap:20px 18px}.season-cards img{margin-bottom:7px}.showcase>p{font-size:16px}
+.season-cards a{column-gap:4px}.season-cards small{font-size:13px}
+.story h3 br{display:none}.story h3{font-size:21px}
+.story h2{font-size:25px}.story{gap:19px}
+.plans th,.plans td{font-size:15px;padding:12px 7px}.plans thead th:first-child{width:20%}
+.bookhead{padding:30px 0 20px}.bookhead .lead{font-size:16px}
+#season-links{gap:6px;justify-content:space-between}#season-links a{min-width:0;flex:1;padding:6px 5px}
+.interpret{padding:15px 17px}.chapter header{gap:16px}.chapter caption{font-size:15px}
+.chapter table,.chapter tbody,.chapter td,.chapter th,.chapter tr{display:block;min-width:0}
+.chapter table caption{display:block;padding-bottom:12px}
+.chapter thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.chapter tr{display:grid;grid-template-columns:54px repeat(3,1fr);padding:12px 0;border-bottom:1px solid var(--line);gap:7px 6px}
+.chapter th,.chapter td{border:none;padding:0;font-size:15px}
+.chapter th{grid-row:1/3;font-size:18px}
+.chapter td:nth-child(5){grid-column:2/3}.chapter td:nth-child(6){grid-column:3/5}
+.chapter td:before{font-size:12px;color:var(--mid);display:block}
+.chapter td:nth-child(2):before{content:"初候"}
+.chapter td:nth-child(3):before{content:"二候"}
+.chapter td:nth-child(4):before{content:"三候"}
+.chapter td:nth-child(5):before{content:"花紋"}
+.chapter td:nth-child(6):before{content:"插畫主題"}
+.chapter details{padding:11px 15px}
+}
+@media(max-width:504px){.mast nav{display:grid;grid-template-columns:repeat(3,max-content);column-gap:18px;row-gap:1px}.mast nav a{padding:2px 0}.logo img{width:31px}.hero{padding-top:22px}}
+@media(max-width:370px){.mast nav{justify-content:start}.hero .actions{gap:10px 14px;font-size:14px}.hero .button{font-size:14px;padding:8px 11px}.season-cards a span{font-size:12px}.season-cards strong{font-size:20px}.plans th,.plans td{font-size:14px;padding:9px 5px}.chapter td{font-size:14px}.chapter tr{grid-template-columns:43px repeat(3,1fr)}.story h3{font-size:19px}.hero .lead{font-size:15px}}
+.bookhead h1,.read h1,.story h3{text-wrap:balance}
+@media(max-width:504px){.mast nav{width:100%;grid-template-columns:repeat(3,1fr);gap:2px 8px}.mast nav a:nth-child(3n+2){text-align:center}.mast nav a:nth-child(3n){text-align:right}.mast nav a{padding:4px 0}.hero .pair figcaption{text-wrap:balance}}

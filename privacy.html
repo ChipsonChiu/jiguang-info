@@ -1,5 +1,59 @@
 <!doctype html>
-<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>吉光隱私權政策 · DBG Studio</title><style>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>吉光隱私權政策｜天光城市、手札與備份資料</title>
+<meta name="description" content="吉光不要求定位權限。了解天光如何計算、什麼時候會查詢天氣、日記與問事紀錄如何儲存，以及如何管理未另加密的 JSON 備份。">
+<link rel="canonical" href="https://chipsonchiu.github.io/jiguang-info/privacy.html">
+<link rel="icon" type="image/png" href="assets/jiguang.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:site_name" content="吉光・天大的小事">
+<meta property="og:title" content="吉光隱私權政策｜天光城市、手札與備份資料">
+<meta property="og:description" content="吉光不要求定位權限。了解天光如何計算、什麼時候會查詢天氣、日記與問事紀錄如何儲存，以及如何管理未另加密的 JSON 備份。">
+<meta property="og:url" content="https://chipsonchiu.github.io/jiguang-info/privacy.html">
+<meta property="og:image" content="https://chipsonchiu.github.io/jiguang-info/assets/jiguang.png">
+<meta property="og:image:alt" content="吉光 App 圖示">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "DBG Studio",
+      "@id": "https://chipsonchiu.github.io/jiguang-info/#studio"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://chipsonchiu.github.io/jiguang-info/privacy.html#page",
+      "url": "https://chipsonchiu.github.io/jiguang-info/privacy.html",
+      "name": "吉光隱私權政策｜天光城市、手札與備份資料",
+      "description": "吉光不要求定位權限。了解天光如何計算、什麼時候會查詢天氣、日記與問事紀錄如何儲存，以及如何管理未另加密的 JSON 備份。",
+      "inLanguage": "zh-Hant",
+      "publisher": {
+        "@id": "https://chipsonchiu.github.io/jiguang-info/#studio"
+      },
+      "about": {
+        "@type": "MobileApplication",
+        "@id": "https://chipsonchiu.github.io/jiguang-info/#app",
+        "name": "吉光・天大的小事｜隨天色變化的節氣手札"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "吉光・天大的小事",
+          "item": "https://chipsonchiu.github.io/jiguang-info/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "隱私",
+          "item": "https://chipsonchiu.github.io/jiguang-info/privacy.html"
+        }
+      ]
+    }
+  ]
+}</script><style>
 :root{--paper:#f8f7f1;--dark:#172f36;--mid:#435d62;--sea:#185f60;--line:#cedbd6;--box:#e6eee8;--glow:#f6ebdd;--glass:linear-gradient(125deg,#e1efeb,#f4f3e6 60%,#f4e1ce);color-scheme:light dark}
 *{box-sizing:border-box}
 body{margin:0;font:16px/1.9 -apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans CJK TC',sans-serif;color:var(--dark);background:var(--paper);overflow-wrap:anywhere}
@@ -38,25 +92,25 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:18px;pa
 article,aside{scroll-margin-top:1rem}.contact a{overflow-wrap:anywhere}aside p+p{margin-top:.85em}aside a{display:inline-block;margin-top:8px}summary{min-height:44px}details[open] summary{color:var(--sea);font-weight:600}
 </style></head>
 <body id="top"><header><div class="jewel" aria-hidden="true"><i></i><i></i><i></i></div><div class="frame"><div class="brand"><span><b>吉光</b> JIGUANG</span><span>DBG STUDIO</span></div>
-<h1>吉光隱私權政策</h1><p class="date">吉光 1.0（B851）　／　2026 年 12 月 22 日更新</p></div></header><main><p class="intro">吉光無須註冊。日記和作品預設保存在你的裝置上。基本功能不查詢天氣。「吉光經典組合」預設透過 Apple 查詢所選城市的天氣，也能改用離線模式。吉光不會要求定位權限。</p><nav aria-label="跳至段落"><a href="#daily">日常紀錄</a><a href="#weather">天氣</a><a href="#purchase">購買</a><a href="#previous">舊版說明</a><a href="#backup">備份</a><a href="#visible">分享</a><a href="#delete">刪除</a><a href="#testing">測試資料</a><a href="#contact">聯絡我們</a></nav><section id="daily"><h2><span class="num">01</span>你的日常紀錄</h2><article><h3>保存在這台 iPhone 上</h3><p>吉光不需要註冊帳號。日記、光片、光點、提問、結果、回顧、共鳴度、標籤、時間和作品保存在裝置上，讓你重讀過去的日子、整理光點、拼貼和分享作品。吉光也會記住你的顯示偏好。</p></article>
-<article><h3>天光、城市與出生資料</h3><p>吉光不會要求定位權限或讀取手機位置。你可以跟隨裝置時區，或手動選擇天光城市。日期、日出與日落都在裝置上計算。生日、出生時間、出生城市和性別可略過。這些資料用來在裝置上計算光色與「專屬光譜」中的命盤，按下「儲存」或「儲存命盤」才會留下一組出生資料。直接關閉預覽不會變更原有資料。</p></article>
-<article id="weather"><h3>自動查詢天氣</h3><p>基本功能只顯示天光與靜態窗景，不會查詢天氣。使用「吉光經典組合」的「自動」模式時，吉光會在前景透過 WeatherKit 將天光城市的代表座標傳給 Apple 查詢天氣。若選擇跟隨裝置時區，吉光會使用該時區對應的城市。查詢不含出生資料、日記或提問。窗景與剪紙動畫在裝置上繪製，切換風景不會改變查詢城市。Apple 說明，座標只用於提供預報，不與個人身分連結，也不會跨查詢追蹤。吉光不會將天氣查詢傳給 DBG Studio。</p></article>
-<article><h3>離線天氣與備份</h3><p>啟用經典組合後，若未設定天氣模式，預設使用「自動」。若舊版保留了你手動關閉天氣查詢的設定，則使用「季節模擬」。可到「個人 → 設定 → 窗外的城市 → 天氣模式」改選「季節模擬」或「手動」。這兩種模式都在裝置上呈現天氣，不會連線查詢。預報不會寫入日記或吉光的 JSON 備份。天光城市則會隨紀錄儲存，可能包含在備份裡。</p></article>
-<article id="purchase"><h3>加購與回復購買</h3><p>正式版透過 Apple 的 StoreKit 確認「吉光經典組合」的購買狀態。吉光不會將日記、提問或出生資料送交 Apple 驗證購買。還原吉光的 JSON 備份不會開啟加購功能。透過 TestFlight 體驗的功能不會轉為正式版的購買紀錄。</p></article>
+<h1>吉光隱私權政策</h1><p class="date">吉光 1.0（B858）　／　DBG Studio ｜ 2026 年 12 月 30 日更新。</p></div></header><main><p class="intro">吉光無須註冊。日記和作品預設保存在你的裝置上。基本功能不查詢天氣。「吉光經典組合」預設透過 Apple 查詢所選城市的天氣，也能改用離線模式。吉光不會要求定位權限。</p><nav aria-label="跳至段落"><a href="#daily">日常紀錄</a><a href="#weather">天氣</a><a href="#purchase">購買</a><a href="#previous">舊版說明</a><a href="#backup">備份</a><a href="#visible">分享</a><a href="#delete">刪除</a><a href="#testing">測試資料</a><a href="#contact">聯絡我們</a></nav><section id="daily"><h2><span class="num">01</span>你的日常紀錄</h2><article><h3>保存在這台 iPhone 上</h3><p>吉光不需要註冊帳號。日記、光片、光點、提問、結果、回顧、共鳴度、標籤、時間和作品保存在裝置上，讓你重讀過去的日子、整理光點、拼貼和分享作品。吉光也會記住你的顯示偏好。</p><p>「今日」和「片羽集」清單共用一份短句草稿。收起鍵盤或切換分頁時，草稿會暫時保留。請先點勾號或鍵盤上的「完成」儲存，再備份日記。</p></article>
+<article><h3>天光、城市與出生資料</h3><p>吉光不會要求定位權限或讀取手機位置。你可以跟隨裝置時區，或手動選擇天光城市。日期、日出、日落與天色都在裝置上計算。窗景偏好保存在這台裝置。吉光不會讀取指南針或使用相機，也不會另行查詢空氣品質。生日、出生時間、出生城市和性別可略過。這些資料用來在裝置上計算光色與「專屬光譜」中的命盤，按下「儲存」或「儲存命盤」才會留下一組出生資料。直接關閉預覽不會變更原有資料。</p></article>
+<article id="weather"><h3>自動查詢天氣</h3><p>基本功能只顯示天光與靜態窗景，不會查詢天氣。使用「吉光經典組合」的「自動」模式時，吉光會在前景透過 WeatherKit 將天光城市的代表座標傳給 Apple 查詢天氣。若選擇跟隨裝置時區，吉光會使用該時區對應的城市。查詢不含出生資料、日記或提問。吉光會依所看時刻的預報，在裝置上繪製天氣。選用「純天光」時，吉光也會依可用的雲量調整天色。窗景、玻璃上的水珠和剪紙動畫都在裝置上繪製。切換插畫不會改變查詢城市。Apple 說明，座標只用於提供預報，不與個人身分連結，也不會跨查詢追蹤。吉光不會將天氣查詢傳給 DBG Studio。</p></article>
+<article><h3>離線天氣與備份</h3><p>啟用經典組合後，若未設定天氣模式，預設使用「自動」。若舊版保留了你手動關閉天氣查詢的設定，則使用「季節模擬」。可到「一日天光 → 窗景與天氣 → 天氣模式」改選「季節模擬」或「手動」。這兩種模式都在裝置上呈現天氣，不會連線查詢。天氣預報和雲量不會寫入日記或吉光的 JSON 備份。天光城市則會隨紀錄儲存，可能包含在備份裡。</p></article>
+<article id="purchase"><h3>加購與回復購買</h3><p>正式版透過 Apple 的 StoreKit 確認「吉光經典組合」的購買狀態。吉光不會將日記、提問或出生資料送交 Apple 驗證購買。還原吉光的 JSON 備份不會開啟加購功能。透過 TestFlight 體驗的功能不會轉為正式版的購買紀錄。</p><p>點「兌換優惠碼」會開啟 Apple 的兌換畫面。代碼由你直接交給 Apple，吉光不會讀取或儲存你輸入的代碼。只有 StoreKit 驗證通過、商品相符且未撤銷的交易才能解鎖。回報問題時，請勿附上優惠碼。</p></article>
 <div class="more"><a href="https://developer.apple.com/weatherkit/">Apple 的 WeatherKit 隱私權說明</a></div>
-<aside id="previous"><strong>B840、B841 的定位與天氣</strong><p>只有按下「依定位帶入城市與時區」才會向 iPhone 取得一次位置。吉光會在裝置上比對附近的內建城市，僅儲存選定的城市，不保存或傳送定位座標，也不會在背景持續定位。你可以手動改選城市，或在 iPhone 設定中撤回定位權限。</p><p>預設使用內建晴天。開啟「跟隨當日天氣」後，吉光會在前景以所選城市的代表座標向挪威氣象研究所 MET Norway 取得逐時預報。該服務會記錄查詢座標與來源 IP，用於服務維護與安全管理。查詢不含出生資料、日記、提問或手機定位座標。預報暫存在裝置快取，更新失敗時最多沿用六小時內取得的預報，缺少資料的時段會標示並顯示內建晴天。關閉開關後停止查詢。</p><a href="https://api.met.no/doc/TermsOfService">MET Norway 的資料處理說明</a></aside>
-<article><h3>個人頁鎖</h3><p>你可以在「個人 → 設定」開啟個人頁鎖，預設為關閉。離開「個人」或將吉光切到背景後，再次進入時需要解鎖。開關此功能和解鎖時，由 iPhone 透過 Face ID、Touch ID 或裝置密碼驗證身分。吉光只接收驗證結果，不會取得臉部資料、指紋或裝置密碼。開關狀態保存在本機，不會寫入吉光匯出的 JSON 備份。其他分頁、日記、光點及小工具仍可照常查看，備份檔也不會因此加密。</p></article>
+<aside id="previous"><div data-nosnippet><strong>僅適用舊版 B840、B841 的定位與天氣</strong><p>以下為舊版紀錄。B858 不要求定位，也不使用此天氣服務。舊版只有按下「依定位帶入城市與時區」才會向 iPhone 取得一次位置。吉光會在裝置上比對附近的內建城市，僅儲存選定的城市，不保存或傳送定位座標，也不會在背景持續定位。你可以手動改選城市，或在 iPhone 設定中撤回定位權限。</p><p>預設使用內建晴天。開啟「跟隨當日天氣」後，吉光會在前景以所選城市的代表座標向挪威氣象研究所 MET Norway 取得逐時預報。該服務會記錄查詢座標與來源 IP，用於服務維護與安全管理。查詢不含出生資料、日記、提問或手機定位座標。預報暫存在裝置快取，更新失敗時最多沿用六小時內取得的預報，缺少資料的時段會標示並顯示內建晴天。關閉開關後停止查詢。</p><a href="https://api.met.no/doc/TermsOfService">MET Norway 的資料處理說明</a></div></aside>
+<article id="lock"><h3>個人頁鎖</h3><p>你可以在「個人 → 設定」開啟個人頁鎖，預設為關閉。離開「個人」或將吉光切到背景後，再次進入時需要解鎖。開關此功能和解鎖時，由 iPhone 透過 Face ID、Touch ID 或裝置密碼驗證身分。吉光只接收驗證結果，不會取得臉部資料、指紋或裝置密碼。開關狀態保存在本機，不會寫入吉光匯出的 JSON 備份。其他分頁、日記、光點及小工具仍可照常查看，備份檔也不會因此加密。</p></article>
 <article><h3>開發團隊能看到什麼</h3><p>吉光不會自動把你的日記、提問、作品或出生資料傳到 DBG Studio 的伺服器。我們不販售個人資料。吉光沒有廣告、第三方分析工具或跨 App 追蹤。你主動提供的回饋及 TestFlight 的測試資料另見下方說明。</p></article>
 </section><section id="backup"><h2><span class="num">02</span>備份與換手機</h2><article><h3>由你決定是否備份</h3><p>到「個人 → 設定 → 資料管理」可以手動匯出，也可以開啟預設關閉的「自動備份」。你可以在「檔案」選擇 iCloud Drive 或其他私人資料夾。iPhone 的系統備份也可能依你的設定包含吉光的本機資料。</p></article>
-<article><h3>備份裡有什麼</h3><p>JSON 備份可能包含日記、光片、光點、提問與回顧、標籤、作品、時間、時區、天光城市、部分設定和已儲存的出生資料。吉光沒有另為備份檔加密或設定密碼。能讀取檔案的人也能看見內容，請勿使用共用資料夾。</p></article>
+<article><h3>備份裡有什麼</h3><p>JSON 備份可能包含日記、光片、光點、提問與回顧、標籤、作品、時間、時區、天光城市、部分設定和已儲存的出生資料。吉光沒有另為備份檔加密或設定密碼。能讀取檔案的人也能看見內容，請勿使用共用資料夾。</p><p>點「匯出備份」後，吉光會先提醒你檔案含有私人紀錄。點「選擇儲存位置」才會開啟檔案選擇畫面。匯入時可以先看檔名、紀錄筆數及是否包含出生資料，再決定要取代或取消。</p></article>
 <article><h3>資料夾的存取權限</h3><p>選取資料夾會授權吉光存取該資料夾及其內容。吉光會在裝置上記住授權和最近寫入的資訊，用於寫入及核對副本。選好資料夾後會先備份一次。使用吉光時，紀錄變更後約 12 秒會嘗試另存新檔。App 暫停或關閉時，備份可能尚未完成。</p></article>
 <article><h3>開啟雲端備份後</h3><p>雲端服務商負責傳輸和儲存副本，依該服務的條款和隱私權政策處理。吉光不會自動合併不同裝置的日記。看到檔案已寫入後，仍請到「檔案」確認雲端上傳進度。</p></article>
 <article><h3>停止備份或還原</h3><p>關閉「自動備份」會移除吉光記住的資料夾授權設定。已開始的寫入可能仍會完成，舊檔會留在原處，請自行管理或刪除。還原前請另存目前的紀錄。確認還原後，備份會取代本機紀錄和出生資料，自動備份與所有提醒也會關閉。</p></article>
-<aside><strong>刪除吉光前，請先備份</strong><p>刪除吉光或換手機前，請先匯出想保留的紀錄。若使用 iCloud Drive，請到「檔案」確認最新副本已上傳。</p></aside></section><section id="visible"><h2><span class="num">03</span>畫面、提醒與分享</h2><article><h3>主畫面與鎖定畫面</h3><p>吉光會在同一台裝置上與小工具共用日期、時區、日出日落、干支、宜忌摘要、每日短句、光片、作品和顯示設定。小工具不會讀取你的日記、提問、回顧或出生資料。旁人可能看見畫面，並從小光片的形狀和顏色辨認記錄方法。你可以移除小工具。</p></article>
-<article><h3>通知與提醒</h3><p>每日拾光、節氣更替、月末拾光錄和今日日落預設關閉。你主動開啟時，吉光才會要求通知權限。iPhone 依天光城市的時區與本機拾光日期安排提醒。通知可能出現在鎖定畫面，不含日記、提問、出生資料或作品內容。提醒偏好只保存在本機，不會寫入吉光的 JSON 備份。你可以到「個人 → 通知與提醒」分別取消，或在 iPhone 設定中關閉吉光的通知權限。</p></article>
-<article><h3>儲存到相簿與分享作品</h3><p>一般作品圖會顯示作品名稱、年月、光片數和圖案。若為「自己拼」的作品選擇透明背景，匯出的 PNG 只會保留光片，不含作品名稱、年月與光片數。晨昏對照圖會顯示日期、日出和日落時間。你也可以儲存或分享節氣卡與年度封面。請先預覽，避免在作品名中放入私人內容。點「儲存到相簿」時，吉光只會要求新增照片的權限，不會讀取相簿中的其他照片。存下的圖片由「照片」管理，可能依你的設定同步到 iCloud。分享時，副本由你選擇的 App、服務或收件人管理。</p></article>
+<aside><strong>刪除吉光前，請先備份</strong><p>刪除吉光或換手機前，請先匯出想保留的紀錄。若使用 iCloud Drive，請到「檔案」確認最新副本已上傳。</p></aside></section><section id="visible"><h2><span class="num">03</span>畫面、提醒與分享</h2><article><h3>主畫面與鎖定畫面</h3><p>吉光會在同一台裝置上與小工具共用日期、時區、日出日落、干支、宜忌摘要、吉光提供的每日短句、光片、作品和顯示設定。小工具不會讀取你的日記、提問、回顧或出生資料。旁人可能看見畫面，並從小光片的形狀和顏色辨認記錄方法。你可以移除小工具。</p></article>
+<article><h3>通知與提醒</h3><p>每日拾光、節氣更替、月末拾光錄和今日日落預設關閉。你主動開啟時，吉光才會要求通知權限。iPhone 依天光城市的時區與本機拾光日期安排提醒。通知可能出現在鎖定畫面，不含日記、提問、出生資料或作品內容。提醒偏好只保存在本機，不會寫入吉光的 JSON 備份。你可以到「個人 → 通知與提醒」分別取消，或在 iPhone 設定中關閉吉光的通知權限。</p><p>變更天光城市會取消當天的日落提醒。要為新城市設定提醒，請回到「通知與提醒」或「一日天光」。</p></article>
+<article><h3>儲存到相簿與分享作品</h3><p>一般作品圖會顯示作品名稱、年月、光片數和圖案。若為「自己拼」的作品選擇透明背景，匯出的 PNG 只會保留光片，不含作品名稱、年月與光片數。晨昏對照圖會顯示日期、日出和日落時間。你也可以儲存或分享節氣卡與年度封面。節氣卡會印出你在預覽中確認的文字。分享前，請檢查作品名稱和卡片文字，避免透露私人資訊。點「儲存到相簿」時，吉光只會要求新增照片的權限，不會讀取相簿中的其他照片。存下的圖片由「照片」管理，可能依你的設定同步到 iCloud。分享時，副本由你選擇的 App、服務或收件人管理。</p></article>
 </section><section id="delete"><h2><span class="num">04</span>修改與刪除</h2><article><h3>刪除一筆紀錄</h3><p>在「片羽集」選擇日期，點「修改這一句」，再點「刪除這一句」並確認。要刪除光點，可向左滑動該筆紀錄後點「刪除」，或從詳情的「更多操作」選擇刪除，再確認。提問、結果、回顧和共鳴度會一併移除。當天同一種方法的最後一筆刪除後，對應的小光片及材質也會從收藏和作品中移除，主光片和日記會保留。</p></article>
-<article><h3>標籤與問事次數</h3><p>刪除自訂標籤後，已儲存的光點中仍可能留有該標籤。使用基本功能時，即使刪除光點，吉光仍會保留日期和方法代碼，用來計算每天的問事次數。這些資料不含提問和結果，可能包含在備份中。</p></article>
+<article><h3>標籤與問事次數</h3><p>刪除自訂標籤後，已儲存的光點中仍可能留有該標籤。使用基本功能時，即使刪除光點，吉光仍會保留日期和方法代碼，用來計算每天的問事次數。這些資料不含提問和結果，可能包含在備份中。</p><p>重新命名自訂標籤也不會改寫已儲存的光點。若要移除某筆紀錄中的私人內容，請檢查原紀錄及先前另存的備份。</p></article>
 <article><h3>移除出生資料</h3><p>到「個人 → 設定 → 出生資料」，選「移除出生資料，改用通用農民曆」。移除本機資料後，先前匯出的檔案仍可能包含出生資料。</p></article>
 <article><h3>清除所有本機紀錄</h3><p>紀錄會留在裝置上，直到你修改、刪除、取代、清除或刪除吉光。在「個人 → 設定 → 資料管理」選「清除所有本機紀錄」並確認，即可清除出生資料、日記、光點與作品。清除後會關閉自動備份、取消所有提醒，並重新拾起當天的光片。部分外觀偏好可能保留。若本機檔案損壞，只有在你確認保留原檔並還原時，吉光才會另外保留受檔案保護的本機副本。副本不會寫入匯出的 JSON，可透過「清除所有本機紀錄」一併移除。</p></article>
 <article><h3>其他地方的副本</h3><p>清除紀錄或刪除吉光，不會一併刪除相簿裡的圖片、外部資料夾的備份、系統備份或已分享的副本。請在「照片」、「檔案」、相應服務或系統設定中管理，必要時聯絡收件人。開發團隊無法替你讀取或刪除這些副本。</p></article>
@@ -66,5 +120,5 @@ article,aside{scroll-margin-top:1rem}.contact a{overflow-wrap:anywhere}aside p+p
 <article><h3>來信與資料請求</h3><p>你直接來信時，我們會收到你的信箱、信件內容和附件，用來回覆、處理問題或受理資料請求。我們僅在處理和追蹤問題所需期間保留自行保存的信件及測試資料，當目的達成後會刪除或去識別化，依法必須保留的資料除外。你可來信要求查閱、更正或刪除由我們管理的資料。</p></article>
 <article><h3>其他服務如何處理資料</h3><p>如需委託服務商處理支援資料，我們會要求對方提供至少與本政策相同的保護。你自行選擇的檔案儲存和分享服務各自管理你交付的副本。</p></article>
 <article><h3>瀏覽政策與支援網頁</h3><p>這兩個網頁沒有加入廣告或分析工具。當你開啟由 GitHub Pages 提供的網頁時，GitHub 會基於安全目的記錄訪客的 IP 位址。瀏覽網頁不需要上傳日記或備份。</p></article>
-<div class="more"><a href="https://www.apple.com/tw/legal/privacy/data/zh-tw/test-flight/">Apple 的 TestFlight 隱私權說明</a><a href="https://privacy.apple.com/">管理 Apple 資料</a><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages 訪客紀錄</a></div></section><section id="contact" class="contact"><h2>聯絡 DBG Studio</h2><a href="mailto:donbogua.inc@gmail.com">donbogua.inc@gmail.com</a><p>如需協助或想查閱、更正、刪除由我們管理的資料，請來信說明需求。若與先前的回報有關，提供大致日期和當時使用的信箱即可。請不要附上出生資料、日記、提問全文、帳號密碼或備份檔。</p></section><nav aria-label="相關頁面"><a href="support.html">吉光支援與常見問題 →</a></nav></main><footer><span>吉光　／　DBG Studio</span><a href="#top">回到頁首 ↑</a></footer></body></html>
+<div class="more"><a href="https://www.apple.com/tw/legal/privacy/data/zh-tw/test-flight/">Apple 的 TestFlight 隱私權說明</a><a href="https://privacy.apple.com/">管理 Apple 資料</a><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages 訪客紀錄</a></div></section><section id="contact" class="contact"><h2>聯絡 DBG Studio</h2><a href="mailto:donbogua.inc@gmail.com">donbogua.inc@gmail.com</a><p>如需協助或想查閱、更正、刪除由我們管理的資料，請來信說明需求。若與先前的回報有關，提供大致日期和當時使用的信箱即可。請不要附上出生資料、日記、提問全文、帳號密碼、優惠碼或備份檔。</p></section><nav aria-label="相關頁面"><a href="index.html">吉光介紹</a><a href="support.html">吉光支援與常見問題 →</a></nav></main><footer><span>吉光　／　DBG Studio</span><a href="#top">回到頁首 ↑</a></footer></body></html>
 

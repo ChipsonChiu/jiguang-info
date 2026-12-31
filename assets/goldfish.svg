@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 372" role="img" aria-labelledby="title">
+<title id="title">橙紅與金黃的玻璃光片拼成一尾金魚</title>
+<defs>
+  <linearGradient id="water" x2="0.6" y2="1"><stop stop-color="#f9edca"/><stop offset="0.58" stop-color="#eff1d9"/><stop offset="1" stop-color="#92d1c0"/></linearGradient>
+  <linearGradient id="red" x2=".8" y2=".8"><stop stop-color="#fcac4a"/><stop offset=".57" stop-color="#ff7946"/><stop offset="1" stop-color="#df432a"/></linearGradient>
+  <linearGradient id="amber" x2=".25" y2="1"><stop stop-color="#ffec9d"/><stop offset="1" stop-color="#fca32f"/></linearGradient>
+  <linearGradient id="green" x2=".45" y2="1"><stop stop-color="#a4e5d1"/><stop offset="1" stop-color="#267a78"/></linearGradient>
+  <linearGradient id="flame" x2=".9" y2="1"><stop stop-color="#fca977"/><stop offset=".5" stop-color="#f55537"/><stop offset="1" stop-color="#af3635"/></linearGradient>
+  <pattern id="line" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(27)">
+    <path d="M1 0 V8" stroke="#fff" stroke-width="2.5" opacity=".26"/><path d="M5 0 V8" stroke="#a14418" opacity=".14"/></pattern>
+  <pattern id="diamond" width="24" height="20" patternUnits="userSpaceOnUse"><path d="M12 0 24 10 12 20 0 10Z" fill="none" stroke="#fff" opacity=".36" stroke-width="1.8"/></pattern>
+  <path id="head" d="M-80 0 A80 80 0 0 1 0 -80 V0Z"/>
+  <path id="tail" d="M160 0 Q160 -79 245 -85 Q244 -2 160 0Z"/>
+  <path id="belly" d="M0 0 H80 Q80 80 0 80Z"/>
+  <path id="fin" d="M0 -80 V-121 H42 L82 -80Z"/>
+</defs>
+<circle cx="277" cy="186" r="179" fill="url(#water)"/>
+<g fill="none" stroke="#58a699">
+  <ellipse cx="295" cy="296" rx="224" ry="34" stroke-width="1.4" opacity=".65"/>
+  <ellipse cx="307" cy="296" rx="179" ry="22" opacity=".52"/>
+  <ellipse cx="199" cy="332" rx="123" ry="19" opacity=".35"/>
+  <circle cx="92" cy="100" r="13"/><circle cx="119" cy="128" r="6"/><circle cx="115" cy="67" r="5"/>
+</g>
+<circle cx="440" cy="64" r="24" fill="#ffba56" opacity=".75"/>
+<g transform="translate(201 195) rotate(-9)" stroke="#fff7d9" stroke-width="2.6" stroke-linejoin="round">
+  <use href="#head" fill="url(#red)"/><use href="#head" fill="url(#line)"/>
+  <use href="#head" transform="scale(1 -1)" fill="url(#flame)"/>
+  <path d="M0 -80 H80 V0 H0Z" fill="url(#amber)"/><path d="M0 -80 H80 V0 H0Z" fill="url(#diamond)"/>
+  <path d="M0 0 H80 V80 H0Z" fill="#ffcf70"/>
+  <use href="#belly" fill="url(#red)"/><use href="#belly" fill="url(#line)"/>
+  <path d="M80 -80 160 0 H80Z" fill="url(#red)"/>
+  <path d="M80 80 160 0 H80Z" fill="url(#green)"/><path d="M80 80 160 0 H80Z" fill="url(#line)"/>
+  <use href="#tail" fill="url(#flame)"/><use href="#tail" fill="url(#diamond)"/>
+  <use href="#tail" transform="scale(1 -1)" fill="url(#red)"/><use href="#tail" transform="scale(1 -1)" fill="url(#line)"/>
+  <use href="#fin" fill="url(#green)"/><use href="#fin" fill="url(#line)"/>
+  <path d="M0 80 H56 L31 116Z" fill="url(#amber)"/>
+</g>
+<circle cx="158" cy="176" r="10" fill="#173d45" stroke="#fff5cf" stroke-width="3"/>
+</svg>
